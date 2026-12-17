@@ -155,6 +155,21 @@ exports[`CourseEditFormComponent > should snap when in ADD Mode and is display o
               type="text"
             >
             </select>
+            <p
+              class="form-text"
+            >
+              Need course creation access for another institution?
+            </p>
+            <p
+              class="form-text"
+            >
+              <a
+                href="/web/front/request"
+                routerlink="/web/front/request"
+              >
+                Request access here.
+              </a>
+            </p>
           </div>
         </div>
         <div
@@ -376,6 +391,21 @@ exports[`CourseEditFormComponent > should snap when in ADD Mode with default fie
               type="text"
             >
             </select>
+            <p
+              class="form-text"
+            >
+              Need course creation access for another institution?
+            </p>
+            <p
+              class="form-text"
+            >
+              <a
+                href="/web/front/request"
+                routerlink="/web/front/request"
+              >
+                Request access here.
+              </a>
+            </p>
           </div>
         </div>
         <div

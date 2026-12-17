@@ -26,6 +26,14 @@ describe('UnauthorizedWarningPageComponent', () => {
     expect(component.reason).toBe('You are not an instructor of any course.');
   });
 
+  it('should show course creation request link for instructor role', () => {
+    fixture.componentRef.setInput('role', 'instructor');
+    fixture.detectChanges();
+    const requestLink: HTMLAnchorElement | null = fixture.nativeElement.querySelector('a[href="/web/front/request"]');
+    expect(requestLink).not.toBeNull();
+    expect(requestLink?.textContent).toContain('Request course creation access.');
+  });
+
   it('should return correct reason for student role', () => {
     fixture.componentRef.setInput('role', 'student');
     fixture.detectChanges();

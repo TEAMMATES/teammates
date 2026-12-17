@@ -143,6 +143,12 @@
               <option [value]="institute.id">{{ institute.name }}</option>
             }
           </select>
+          @if (isInAddMode) {
+            <p class="form-text">Need course creation access for another institution?</p>
+            <p class="form-text">
+              <a routerLink="/web/front/request">Request access here.</a>
+            </p>
+          }
         </div>
       </div>
       <div class="row form-group">
