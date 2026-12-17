@@ -20,6 +20,7 @@ import { ErrorMessageOutput } from '../../error-message-output';
 import { AjaxLoadingComponent } from '../ajax-loading/ajax-loading.component';
 import { CopyCourseModalResult } from '../copy-course-modal/copy-course-modal-model';
 import { CopyCourseModalComponent } from '../copy-course-modal/copy-course-modal.component';
+import { RouterLink } from '@angular/router';
 
 const formatTwoDigits = (n: number): string => {
   if (n < 10) {
@@ -35,7 +36,7 @@ const formatTwoDigits = (n: number): string => {
   selector: 'tm-course-edit-form',
   templateUrl: './course-edit-form.component.html',
   styleUrls: ['./course-edit-form.component.scss'],
-  imports: [NgClass, NgbTooltip, AjaxLoadingComponent, FormsModule],
+  imports: [NgClass, RouterLink, NgbTooltip, AjaxLoadingComponent, FormsModule],
 })
 export class CourseEditFormComponent implements OnInit, OnDestroy {
   private timezoneService = inject(TimezoneService);

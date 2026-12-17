@@ -353,6 +353,16 @@ describe('CourseEditFormComponent', () => {
     expect(emitSpy).toHaveBeenCalled();
   });
 
+  it('should show course creation request link in ADD mode', () => {
+    component.formMode = CourseEditFormMode.ADD;
+    component.formModel = DEFAULT_COURSE_ADD_FORM_MODEL();
+    fixture.detectChanges();
+
+    const requestLink: HTMLAnchorElement | null = fixture.nativeElement.querySelector('a[href="/web/front/request"]');
+    expect(requestLink).not.toBeNull();
+    expect(requestLink?.textContent).toContain('Request access here.');
+  });
+
   it('should emit closeFormEvent when closeFormHandler is called', () => {
     const closeFormEventSpy = vi.spyOn(component.closeFormEvent, 'emit');
 

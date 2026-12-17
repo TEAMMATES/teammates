@@ -46,6 +46,7 @@ public class CreateAccountVerificationRequestActionTest
         assertEquals("Dr Amelia Hart", result.getName());
         assertEquals("Northbridge Institute of Technology", result.getInstitute());
         assertEquals("SG", result.getCountry());
+        assertEquals(account.id(), result.getAccountId());
         assertEquals(AccountVerificationRequestStatus.PENDING, result.getStatus());
         assertEquals("Please verify my instructor account for upcoming software design courses.",
                 result.getComments());
