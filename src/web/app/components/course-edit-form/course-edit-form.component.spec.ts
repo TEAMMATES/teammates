@@ -358,9 +358,7 @@ describe('CourseEditFormComponent', () => {
     component.formModel = DEFAULT_COURSE_ADD_FORM_MODEL();
     fixture.detectChanges();
 
-    const requestLink: HTMLAnchorElement | null = fixture.nativeElement.querySelector(
-      'a[href="/web/front/request"]',
-    );
+    const requestLink: HTMLAnchorElement | null = fixture.nativeElement.querySelector('a[href="/web/front/request"]');
     expect(requestLink).not.toBeNull();
     expect(requestLink?.textContent).toContain('Request access here.');
   });
